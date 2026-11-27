@@ -11,7 +11,7 @@ A free vids that you can watch it for free to upgrade your learning programming
 - Progress is stored only in your browser (localStorage). It does not sync between devices and is lost if you clear site data.
 
 ## Videos: honest status
-- 6 lessons have a short video: Python, JavaScript, SQL, Prolog, C and Scratch ("What it is and where it is used"). These are automated text slideshows with captions and no narration. They are **not AI-generated**.
+- 6 lessons have a short video: Python, JavaScript, SQL, Prolog, C and Scratch ("What it is and where it is used"). These are silent automated text slideshows (no narration, no captions); the lesson page shows a transcript of the slide text. They are **not AI-generated**.
 - Every other lesson shows a clear "No video available" state. No AI video generation or video hosting is connected.
 - `video-source.js` is the integration point. Add a lesson id to `MANIFEST` with its video URL, an accurate `kind` label, and optional captions and transcript.
 - Lesson text is generic per language family, not hand-written for each language.
