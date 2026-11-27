@@ -1,0 +1,14 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.000
+SQL. A declarative language for querying and managing relational databases.
+
+00:00:07.000 --> 00:00:14.000
+Where SQL is used: Databases, reporting, data analysis.
+
+00:00:14.000 --> 00:00:21.000
+First look. Code: SELECT 'Hello, world!' AS greeting; Asks the database for a value. SQL describes what you want, not how to loop.
+
+00:00:21.000 --> 00:00:28.000
+Related languages: PL/SQL, T-SQL, Datalog.
+

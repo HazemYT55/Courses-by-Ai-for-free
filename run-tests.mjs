@@ -1,0 +1,11 @@
+import {createRequire} from "module";const require=createRequire(import.meta.url);
+const {LANGUAGES,LESSONS}=require("./data.js");let bad=0;const t=(n,c)=>{if(!c){bad++;console.log("FAIL",n)}else console.log("ok  ",n)};
+t("exactly 100 languages",LANGUAGES.length===100);
+t("unique names",new Set(LANGUAGES.map(l=>l.name.toLowerCase())).size===100);
+t("unique ids",new Set(LANGUAGES.map(l=>l.id)).size===100);
+t("every language has data",LANGUAGES.every(l=>l.name&&l.description&&l.tags.length&&l.domains&&l.related.length));
+t("6 lessons each",LESSONS.length===600&&LANGUAGES.every(l=>LESSONS.filter(x=>x.languageId===l.id).length===6));
+t("unique lesson ids",new Set(LESSONS.map(l=>l.id)).size===600);
+const names=new Set(LANGUAGES.map(l=>l.name));const dangling=LANGUAGES.flatMap(l=>l.related.filter(r=>!names.has(r)).map(r=>l.name+"→"+r));
+t("related names all in catalog",dangling.length===0);
+process.exit(bad?1:0);

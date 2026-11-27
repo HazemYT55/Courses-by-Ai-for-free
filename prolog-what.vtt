@@ -1,0 +1,14 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.000
+Prolog. A logic programming language based on facts and rules.
+
+00:00:07.000 --> 00:00:14.000
+Where Prolog is used: Symbolic AI, rule-based systems.
+
+00:00:14.000 --> 00:00:21.000
+First look. Code: likes(mary, wine). ?- likes(mary, wine). true. A fact, then a query about it. Prolog answers by searching its facts and rules.
+
+00:00:21.000 --> 00:00:28.000
+Related languages: Datalog, Mercury, Erlang.
+

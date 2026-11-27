@@ -1,0 +1,14 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.000
+C. A small, low-level language with manual memory management.
+
+00:00:07.000 --> 00:00:14.000
+Where C is used: Operating systems, embedded devices, libraries.
+
+00:00:14.000 --> 00:00:21.000
+First look. Code: #include <stdio.h>  int main(void) {     printf("Hello, world!\n");     return 0; } A complete C program. It starts running in main.
+
+00:00:21.000 --> 00:00:28.000
+Related languages: C++, Rust, Zig.
+

@@ -1,0 +1,14 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.000
+JavaScript. The scripting language of web browsers, also used on servers.
+
+00:00:07.000 --> 00:00:14.000
+Where JavaScript is used: Web front ends, servers, tooling.
+
+00:00:14.000 --> 00:00:21.000
+First look. Code: console.log("Hello, world!"); Writes a message to the browser or Node.js console.
+
+00:00:21.000 --> 00:00:28.000
+Related languages: TypeScript, CoffeeScript, Dart.
+
